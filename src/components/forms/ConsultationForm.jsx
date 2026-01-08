@@ -38,7 +38,29 @@ const ConsultationForm = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        console.log('Form Submitted:', formData);
+
+        // Format message for WhatsApp
+        const message = `*KONSULTASI GRATIS VERCO.DEV*%0A%0A` +
+            `*Data Diri:*%0A` +
+            `- Nama: ${formData.name}%0A` +
+            `- Usaha: ${formData.businessName}%0A` +
+            `- WA: ${formData.whatsapp}%0A` +
+            `- Email: ${formData.email || '-'}%0A%0A` +
+            `*Tentang Bisnis:*%0A` +
+            `- Jenis: ${formData.businessType}%0A` +
+            `- Lama Berdiri: ${formData.duration}%0A` +
+            `- Tim: ${formData.teamSize}%0A%0A` +
+            `*Kebutuhan:*%0A` +
+            `- Aplikasi: ${formData.neededApp.join(', ')}%0A` +
+            `- Masalah: ${formData.problem}%0A` +
+            `- Budget: ${formData.budget}%0A%0A` +
+            `Mohon dibantu rekomendasinya ya Bosku!`;
+
+        const waUrl = `https://wa.me/6285704519549?text=${message}`;
+
+        // Open WhatsApp in new tab
+        window.open(waUrl, '_blank');
+
         setIsSubmitted(true);
     };
 
