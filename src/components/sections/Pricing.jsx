@@ -94,9 +94,9 @@ const Pricing = () => {
                                 ))}
                             </div>
 
-                            <button className={`w-full py-4 rounded-xl font-bold transition-all ${plan.popular ? 'bg-primary-500 text-white shadow-lg hover:bg-primary-600' : 'border-2 border-gray-200 text-gray-700 hover:border-primary-500 hover:text-primary-500'}`}>
+                            <a href="#konsultasi" className={`w-full py-4 rounded-xl font-bold transition-all text-center ${plan.popular ? 'bg-primary-500 text-white shadow-lg hover:bg-primary-600' : 'border-2 border-gray-200 text-gray-700 hover:border-primary-500 hover:text-primary-500'}`}>
                                 {plan.cta}
-                            </button>
+                            </a>
                         </motion.div>
                     ))}
                 </div>
@@ -111,7 +111,7 @@ const Pricing = () => {
                             <p className="text-gray-600">Aplikasi dibuat satu kali, milik Anda selamanya. Mulai 2.5 Juta.</p>
                         </div>
                     </div>
-                    <button className="btn-primary px-8">Konsultasi Gratis Sekarang</button>
+                    <a href="#konsultasi" className="btn-primary px-8">Konsultasi Gratis Sekarang</a>
                 </div>
             </div>
         </section>

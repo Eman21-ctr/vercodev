@@ -68,9 +68,9 @@ const Services = () => {
                                 <p className="text-sm text-gray-500 mb-1">Cocok untuk:</p>
                                 <p className="font-semibold text-gray-900 mb-4">{service.suitable}</p>
                                 <p className="text-xl font-extrabold text-primary-600 mb-6">{service.price}</p>
-                                <button className={`w-full py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all ${idx === 1 ? 'bg-primary-500 text-white shadow-lg' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}>
+                                <a href="#konsultasi" className={`w-full py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all ${idx === 1 ? 'bg-primary-500 text-white shadow-lg' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}>
                                     {service.cta} <ChevronRightIcon className="w-5 h-5" />
-                                </button>
+                                </a>
                             </div>
                         </motion.div>
                     ))}
